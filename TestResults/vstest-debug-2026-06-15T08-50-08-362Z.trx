@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="7c8f477f-c624-45b4-9717-fb1af23c92ff" name="Milosz@DESKTOP-ADGOJ3U 2026-06-15 10:57:39" runUser="DESKTOP-ADGOJ3U\Milosz" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-06-15T10:57:39.4243001+02:00" queuing="2026-06-15T10:57:39.4243002+02:00" start="2026-06-15T10:50:09.2442882+02:00" finish="2026-06-15T10:57:39.4246025+02:00" />
+  <TestSettings name="default" id="80f82d05-e440-4647-b676-e1292c0972e4">
+    <Deployment runDeploymentRoot="Milosz_DESKTOP-ADGOJ3U_2026-06-15_10_57_39" />
+  </TestSettings>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="0" executed="0" passed="0" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>Waiting for debugger attach...&#xD;
+Process Id: 2072, Name: testhost&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="DESKTOP-ADGOJ3U" outcome="Error" timestamp="2026-06-15T10:57:39.3045661+02:00">
+        <Text>vstest.console process failed to connect to testhost process after 450 seconds. This may occur due to machine slowness, please set environment variable VSTEST_CONNECTION_TIMEOUT to increase timeout. The process with id 2072 was still running when this message was reported.</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>
